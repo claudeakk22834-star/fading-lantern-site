@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Угасающий Фонарь — пиксельная RPG о свете и тьме</title>
+<meta name="description" content="Пиксельная RPG о свете и тьме. Играй в браузере, в Telegram или скачай для Android. Открытый код под лицензией MIT.">
+<meta name="theme-color" content="#0d0b14">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Угасающий Фонарь">
+<meta property="og:description" content="Пиксельная RPG о свете и тьме. Играй в браузере, в Telegram или на Android.">
+<meta property="og:image" content="img/og.png">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="preload" href="fonts/press-start-2p-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip" href="#play">К ссылкам на игру</a>
+
+<header class="hero" id="hero">
+  <div class="scene" aria-hidden="true">
+    <img class="scene-img" src="img/hero.png" width="320" height="180" alt="">
+    <div class="dark"></div>
+  </div>
+  <div class="garland" aria-hidden="true"></div>
+
+  <div class="hero-content">
+    <img class="hero-icon" src="img/icon.png" width="72" height="72" alt="">
+    <h1 class="logo"><span class="logo-top">Угасающий</span><span class="logo-bottom">Фонарь</span></h1>
+    <p class="tagline">Пиксельная RPG о свете и тьме. Фонарь здесь — и обзор, и магия, и защита. Пока он горит, тьма держится на расстоянии.</p>
+    <p class="plaque">Новогоднее обновление 0.9.8</p>
+    <div class="cta">
+      <a class="btn btn-gold" href="https://play.miniapka.com/g/4fz3p9z/play" target="_blank" rel="noopener">Играть в браузере</a>
+      <a class="btn" href="https://t.me/Miniappka00_bot?startapp=4fz3p9z_r1593167884" target="_blank" rel="noopener">Играть в Telegram</a>
+    </div>
+  </div>
+  <p class="hint" aria-hidden="true">Веди мышкой или пальцем — фонарь посветит</p>
+</header>
+
+<main>
+
+  <!-- Статусы: data-status="ok" — работает (фонарь горит), data-status="off" — не работает (фонарь погас). -->
+  <section class="section" id="play" aria-labelledby="play-title">
+    <h2 id="play-title">Где играть</h2>
+    <ul class="rows">
+
+      <li class="row" data-status="ok">
+        <svg class="pix-icon" viewBox="0 0 16 16" aria-hidden="true"><use href="#ic-browser"/></svg>
+        <div class="row-text">
+          <h3>Браузер</h3>
+          <p>На компьютере и телефоне, без установки. Сохранения остаются в браузере.</p>
+        </div>
+        <p class="status"><svg viewBox="0 0 10 14" aria-hidden="true"><use href="#lamp"/></svg><span></span></p>
+        <a class="btn" href="https://play.miniapka.com/g/4fz3p9z/play" target="_blank" rel="noopener">Играть</a>
+      </li>
+
+      <li class="row" data-status="ok">
+        <svg class="pix-icon" viewBox="0 0 16 16" aria-hidden="true"><use href="#ic-plane"/></svg>
+        <div class="row-text">
+          <h3>Telegram</h3>
+          <p>Мини-приложение прямо внутри Telegram.</p>
+        </div>
+        <p class="status"><svg viewBox="0 0 10 14" aria-hidden="true"><use href="#lamp"/></svg><span></span></p>
+        <a class="btn" href="https://t.me/Miniappka00_bot?startapp=4fz3p9z_r1593167884" target="_blank" rel="noopener">Открыть в Telegram</a>
+      </li>
+
+      <li class="row" data-status="ok">
+        <svg class="pix-icon" viewBox="0 0 16 16" aria-hidden="true"><use href="#ic-phone"/></svg>
+        <div class="row-text">
+          <h3>Android <small>.apk 0.9.8-beta</small></h3>
+          <p>Android 7.0 и новее, 488 КБ. При установке разреши «неизвестные источники». Ставится поверх прошлой версии, сохранения остаются.</p>
+        </div>
+        <p class="status"><svg viewBox="0 0 10 14" aria-hidden="true"><use href="#lamp"/></svg><span></span></p>
+        <a class="btn" href="https://github.com/claudeakk22834-star/fading-lantern/releases/download/v0.9.8-beta/fading-lantern-0.9.8-beta.apk">Скачать .apk</a>
+      </li>
+
+      <li class="row" data-status="off">
+        <svg class="pix-icon" viewBox="0 0 16 16" aria-hidden="true"><use href="#ic-phone"/></svg>
+        <div class="row-text">
+          <h3>iPhone и iPad <small>.ipa</small></h3>
+          <p>Версия для iPhone ещё не подписана Apple, поэтому не установится. Когда будет готова, напишем в канале.</p>
+        </div>
+        <p class="status"><svg viewBox="0 0 10 14" aria-hidden="true"><use href="#lamp"/></svg><span></span></p>
+        <span class="btn btn-disabled" aria-disabled="true">Пока нельзя скачать</span>
+      </li>
+
+    </ul>
+    <p class="more"><a href="https://github.com/claudeakk22834-star/fading-lantern/releases" target="_blank" rel="noopener">Все версии и архив для игры без интернета (.zip)</a></p>
+  </section>
+
+  <section class="section" aria-labelledby="shots-title">
+    <h2 id="shots-title">Как это выглядит</h2>
+    <div class="shots" tabindex="0" aria-label="Скриншоты, листаются вбок">
+      <figure><img src="img/shots/01-menu.png" width="960" height="540" loading="lazy" alt="Главное меню игры"><figcaption>Главное меню</figcaption></figure>
+      <figure><img src="img/shots/02-city.png" width="960" height="540" loading="lazy" alt="Город Аркхольм"><figcaption>Древний город Аркхольм</figcaption></figure>
+      <figure><img src="img/shots/03-forest.png" width="960" height="540" loading="lazy" alt="Бой со слизнями в лесу"><figcaption>Искра против слизней в Шепчущем лесу</figcaption></figure>
+      <figure><img src="img/shots/04-cave.png" width="960" height="540" loading="lazy" alt="Тёмная пещера"><figcaption>Пещера: без света тени неуязвимы</figcaption></figure>
+      <figure><img src="img/shots/05-graveyard.png" width="960" height="540" loading="lazy" alt="Кладбище ночью"><figcaption>Кладбище Блуждающих Огней</figcaption></figure>
+      <figure><img src="img/shots/06-inventory.png" width="960" height="540" loading="lazy" alt="Сумка героя"><figcaption>Сумка героя и снаряжение</figcaption></figure>
+    </div>
+  </section>
+
+  <div class="pair">
+    <section class="section" aria-labelledby="code-title">
+      <h2 id="code-title">Открытый код</h2>
+      <p>Игра написана на чистом HTML5 Canvas и WebAudio: без движка, библиотек и сборки. Код, графика и музыка открыты под лицензией MIT — читай, меняй, собирай свою версию.</p>
+      <a class="btn" href="https://github.com/claudeakk22834-star/fading-lantern" target="_blank" rel="noopener">Исходники на GitHub</a>
+    </section>
+    <section class="section" aria-labelledby="news-title">
+      <h2 id="news-title">Новости</h2>
+      <p>Обновления, новые тайны и версии для телефонов появляются сначала в Telegram-канале.</p>
+      <a class="btn" href="https://t.me/RPGNEW_MINAPPKA" target="_blank" rel="noopener">Канал @RPGNEW_MINAPPKA</a>
+    </section>
+  </div>
+
+</main>
+
+<footer class="footer">
+  <p>Код, графика, музыка и звуки — MIT, © 2026 heavencas1le.</p>
+  <p>Шрифт Press Start 2P — SIL Open Font License (<a href="fonts/OFL.txt">текст лицензии</a>).</p>
+</footer>
+
+<!-- пиксельные значки: рисуются клетками 1×1 -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="ic-browser" viewBox="0 0 16 16" shape-rendering="crispEdges">
+      <path fill="#0d0b14" d="M1 2h14v12H1z"/><path fill="#4a3f5c" d="M2 3h12v2H2z"/>
+      <path fill="#ff8c5a" d="M3 4h1v1H3z"/><path fill="#ffd84f" d="M5 4h1v1H5z"/><path fill="#8fd14f" d="M7 4h1v1H7z"/>
+      <path fill="#1e2244" d="M2 6h12v7H2z"/>
+      <path fill="#9cd1ff" d="M7 7h2v1H7zM6 8h4v1H6zM5 9h6v2H5zM6 11h4v1H6z"/><path fill="#4f7fd1" d="M7 8h1v4H7zM5 10h6v1H5z"/>
+    </symbol>
+    <symbol id="ic-plane" viewBox="0 0 16 16" shape-rendering="crispEdges">
+      <path fill="#0d0b14" d="M1 7h2V6h3V5h3V4h3V3h3v2h-1v3h-1v3h-1v3h-2v-1h-1v-1H9v1H7v2H6v-4H5V9H3V8H1z"/>
+      <path fill="#9cd1ff" d="M3 7h3V6h3V5h3V4h2v1h-1v3h-1v3h-1v2h-1v-1h-1v-1H8v-1H7v2H6V9H4V8H3z"/>
+      <path fill="#e8f6ff" d="M6 7h3V6h3V5h1v1h-1v1h-1v1H9v1H8v1H7V9H6z"/>
+    </symbol>
+    <symbol id="ic-phone" viewBox="0 0 16 16" shape-rendering="crispEdges">
+      <path fill="#0d0b14" d="M4 1h8v14H4z"/><path fill="#4a3f5c" d="M5 2h6v12H5z"/>
+      <path fill="var(--screen, #3c8a3f)" d="M5 3h6v9H5z"/><path fill="#8a7f9a" d="M7 13h2v1H7z"/>
+    </symbol>
+    <symbol id="lamp" viewBox="0 0 10 14" shape-rendering="crispEdges">
+      <path fill="#0d0b14" d="M4 0h2v1h1v2h1v1h1v9H1V4h1V3h1V1h1z"/>
+      <path fill="var(--lamp-metal, #5a5a6a)" d="M4 1h2v2H4zM2 4h6v1H2zM2 12h6v1H2z"/>
+      <path fill="var(--lamp-glass, #2a2238)" d="M2 5h6v7H2z"/>
+      <path fill="var(--lamp-flame, transparent)" d="M4 7h2v4H4zM5 6h1v1H5z"/><path fill="var(--lamp-core, transparent)" d="M4 9h2v2H4z"/>
+    </symbol>
+  </defs>
+</svg>
+
+<script src="site.js" defer></script>
+</body>
+</html>
