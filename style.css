@@ -25,6 +25,7 @@ img { max-width: 100%; }
 a { color: var(--gold); text-underline-offset: 3px; }
 a:hover { color: var(--glow); }
 :focus-visible { outline: 3px solid var(--glow); outline-offset: 3px; }
+[hidden] { display: none !important; }
 
 .skip { position: absolute; left: 12px; top: -60px; z-index: 10; padding: 10px 14px; background: var(--gold); color: var(--ink); font: 12px var(--pixel); }
 .skip:focus { top: 12px; }
@@ -116,6 +117,14 @@ main { width: min(1120px, 100% - 48px); margin: 0 auto; }
 .shots img { display: block; width: 100%; height: auto; image-rendering: pixelated; border: 3px solid var(--ink); box-shadow: inset 0 0 0 3px var(--dusk), 4px 4px 0 var(--ink); background: var(--night); }
 .shots figcaption { margin-top: 10px; font-size: 15px; color: var(--muted); }
 
+/* эмодзи: все кадры сцены лежат в картинке в ряд, CSS листает их по 12 в секунду — как .tgs в Telegram, без размытия */
+.emoji-grid { --cell: 128px; list-style: none; margin: 0; padding: 24px; display: grid; grid-template-columns: repeat(auto-fill, minmax(var(--cell), 1fr)); gap: 16px; justify-items: center;
+  border: 3px solid var(--ink); box-shadow: inset 0 0 0 3px var(--dusk); background: var(--night); }
+.emo { display: block; width: var(--cell); height: var(--cell); overflow: hidden; }
+.emo img { display: block; width: calc(var(--n) * 100%); max-width: none; height: 100%; image-rendering: pixelated; animation: emo calc(var(--n) * 1s / 12) steps(var(--n)) infinite; }
+@keyframes emo { to { transform: translateX(-100%); } }
+#emoji .cta { margin-top: 28px; }
+
 .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
 
 .footer { width: min(1120px, 100% - 48px); margin: 72px auto 0; padding: 24px 0 40px; border-top: 3px solid #2a2238; font-size: 14px; color: var(--muted); }
@@ -145,10 +154,12 @@ main { width: min(1120px, 100% - 48px); margin: 0 auto; }
   .cta .btn { width: 100%; }
   .section h2 { font-size: 16px; }
   .scene-img { object-position: 57% 100%; }
+  .emoji-grid { --cell: 96px; padding: 12px; gap: 8px; }
   .dark::after { background: linear-gradient(180deg, rgba(13, 11, 20, 0) 55%, var(--ink) 100%); }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .garland { animation: none; }
+  .emo img { animation: none; transform: translateX(calc(var(--s) * -100% / var(--n))); }
   .btn { transition: none; }
 }
